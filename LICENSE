@@ -1,0 +1,28 @@
+Copyright (c) 2026 Yakup Şeker. All Rights Reserved.
+
+PROPRIETARY / ALL RIGHTS RESERVED NOTICE
+
+All intellectual property rights, including copyright, design rights, and any
+rights in the Alban cryptographic protocol specification, wire formats, binary
+keyring specification (ABK3), and accompanying source code and documentation,
+are exclusively owned and retained by Yakup Şeker.
+
+No license or permission is granted—expressly, by implication, or otherwise—to:
+  1. Copy, reproduce, distribute, publish, or sublicense this software or any
+     substantial portion of its source code or documentation;
+  2. Modify, adapt, translate, or create derivative works based upon this
+     software or its protocol implementation; or
+  3. Use this software or any portion thereof for commercial purposes, hosting,
+     or integration into third-party products or services,
+
+without the prior written permission of the copyright holder, except solely to
+the limited extent automatically permitted by GitHub's Terms of Service for
+viewing and inspecting a public repository on GitHub (if published publicly).
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM,
+OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "alban"
+version = "2.0.0"
+description = "Alban v2.0 — 1-Pass Chunk-Chained SIV Streaming AEAD, Binary v3 (ABK3) Keyring, and Split-Process Vault Agent"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Yakup Şeker" }
+]
+classifiers = [
+    "License :: Other/Proprietary License",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Security :: Cryptography",
+]
+dependencies = [
+    "argon2-cffi>=23.1.0",
+]
+
+[project.optional-dependencies]
+gui = [
+    "customtkinter>=5.2.0",
+    "tkinterdnd2>=0.4.0",
+    "pillow>=10.0.0",
+]
+
+[project.scripts]
+alban-cli = "alban_cli:main"
+
+[project.gui-scripts]
+alban-gui = "alban_app:main"
+
+[tool.setuptools]
+py-modules = [
+    "alban_security",
+    "alban_core",
+    "alban_vault",
+    "alban_agent",
+    "alban_cli",
+    "alban_app",
+]

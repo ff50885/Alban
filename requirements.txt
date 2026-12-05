@@ -1,0 +1,11 @@
+# Requires Python >= 3.10
+# Note on Linux (Debian/Ubuntu): install system Tk support for GUI mode via `sudo apt install python3-tk`
+
+# --- Core / CLI / Headless Vault Agent (alban_vault.py, alban_cli.py, alban_agent.py) ---
+# Primary Argon2id (256 MiB) KDF backend; falls back to strengthened stdlib scrypt if omitted
+argon2-cffi>=23.1.0
+
+# --- Desktop GUI Only (alban_app.py — not required by alban_cli.py, alban_agent.py, or alban_core.py) ---
+customtkinter>=5.2.0
+tkinterdnd2>=0.4.0
+pillow>=10.0.0
