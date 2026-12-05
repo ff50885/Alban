@@ -206,6 +206,6 @@ arena.request_wipe()
 
 ## Copyright & License
 
-Copyright © 2026 **Yakup Şeker**. **All Rights Reserved.**
+Copyright © 2026. **All Rights Reserved.**
 
 All rights in the Alban cryptographic algorithm, wire protocol specification, binary keyring format (`ABK3`), and source code are exclusively retained by the author. Copying, modification, redistribution, or commercial use without prior written permission is prohibited. See [`LICENSE`](./LICENSE) for full terms.
